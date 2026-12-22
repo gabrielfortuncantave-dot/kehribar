@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kehribar, restaurant turc et grec, Paris 5e</title>
+<meta name="description" content="La vitrine de Kehribar : mezzés, grillades et baklava au 1 rue des Fossés Saint-Jacques, à deux pas du Panthéon.">
+<meta name="theme-color" content="#0b1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1626; --ink:#060c16;
+  --gold:#d8a548; --amber:#e08a1e; --amber-hi:#ffc46b; --copper:#b0683c;
+  --stone:#efe5d2; --stone-dim:#b7ab97; --line:rgba(216,165,72,.24);
+  --serif:"Fraunces",Georgia,serif; --sans:"Figtree",system-ui,sans-serif; --sign:"Cinzel",Georgia,serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--stone);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber-hi);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s, backdrop-filter .3s}
+.top.solid{background:rgba(8,15,27,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.demo{background:var(--ink);color:var(--stone-dim);font-size:12.5px;text-align:center;padding:5px 12px;line-height:1.3}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px var(--pad)}
+.mark{font-family:var(--sign);font-weight:600;letter-spacing:.34em;color:var(--gold);text-decoration:none;font-size:18px}
+.nav{display:flex;gap:30px;font-size:15px}
+.nav a{text-decoration:none;color:var(--stone);opacity:.88;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.nav a:hover{opacity:1;color:var(--amber-hi)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font:600 15px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s, background .2s}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:linear-gradient(180deg,#f0bf62,#cf8f2c);color:#221203;box-shadow:0 8px 30px rgba(224,138,30,.28)}
+.btn-gold:hover{background:linear-gradient(180deg,#ffd27e,#dc9a33)}
+.btn-line{border-color:rgba(239,229,210,.35);color:var(--stone);background:rgba(6,12,22,.3);backdrop-filter:blur(6px)}
+.btn-line:hover{border-color:var(--gold);color:var(--amber-hi)}
+.bar .btn{padding:10px 18px;font-size:14px}
+.bar .sm{display:none}
+
+/* hero : la vitrine */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#0a1220}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero-media .mob{display:none}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,12,22,.55) 0%,rgba(6,12,22,0) 22%,rgba(6,12,22,.1) 45%,rgba(6,12,22,.86) 88%)}
+.hero-in{position:relative;padding:0 var(--pad) clamp(36px,7vh,72px);width:100%;max-width:1240px;margin:0 auto}
+.hero h1{font-size:clamp(42px,6.4vw,98px);font-weight:300;max-width:11em;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.hero h1 em{font-style:italic;font-weight:300}
+.hero .lede{margin-top:20px;font-size:clamp(17px,1.4vw,20px);max-width:34em;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{margin-top:22px;font-size:14.5px;color:var(--stone);display:flex;align-items:center;gap:10px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+.stars{color:var(--gold);letter-spacing:2px}
+.credit{position:absolute;right:var(--pad);bottom:10px;font-size:11.5px;color:rgba(239,229,210,.6);z-index:2}
+
+/* sections */
+.sec{padding:clamp(70px,11vh,130px) 0}
+.eyebrow{font-size:13.5px;color:var(--gold);margin-bottom:14px}
+h2.big{font-size:clamp(36px,4.6vw,66px);font-weight:300}
+.lead{max-width:34em;color:var(--stone-dim);margin-top:16px}
+
+/* vitrine gallery */
+.vitrine{background:var(--navy)}
+.vhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:44px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:8px;background:#0d1a2e;aspect-ratio:3/4}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:16px;bottom:12px;font:italic 400 20px var(--serif);text-shadow:0 2px 14px rgba(0,0,0,.9)}
+.g1{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+
+/* maison */
+.maison{background:linear-gradient(var(--navy) 0,var(--navy) 60%,#0a1322 100%)}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.maison .txt p.mt{margin-top:22px;max-width:33em;color:var(--stone)}
+.quote{margin-top:34px;padding-left:22px;border-left:2px solid var(--gold)}
+.quote q{font:italic 300 clamp(24px,2.4vw,32px)/1.25 var(--serif);quotes:"« " " »"}
+.quote cite{display:block;margin-top:10px;font-style:normal;font-size:14.5px;color:var(--stone-dim)}
+.collage{position:relative;aspect-ratio:1/1.08}
+.collage img{position:absolute;object-fit:cover;border-radius:6px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.collage .a{width:66%;height:74%;right:0;top:0}
+.collage .b{width:46%;height:52%;left:0;bottom:0;border:6px solid var(--navy)}
+.collage .c{width:30%;height:30%;right:6%;bottom:-4%;border:6px solid var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(50px,8vh,100px);border-top:1px solid var(--line)}
+.facts div{padding:26px 24px 0 0}
+.facts div + div{padding-left:28px;border-left:1px solid var(--line)}
+.facts b{display:block;font:300 clamp(28px,3vw,44px)/1.1 var(--serif);color:var(--amber-hi)}
+.facts span{display:block;margin-top:8px;font-size:15px;color:var(--stone-dim)}
+
+/* carte */
+.carte{background:var(--ink)}
+.carte-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px);margin-top:40px;align-items:start}
+.carte-photo{position:sticky;top:110px;border-radius:10px;overflow:hidden;aspect-ratio:3/4;background:#0d1a2e}
+.carte-photo img{width:100%;height:100%;object-fit:cover}
+.carte-photo figcaption{position:absolute;left:16px;bottom:12px;font:italic 400 20px var(--serif);text-shadow:0 2px 14px rgba(0,0,0,.9)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:500 15px var(--sans);color:var(--stone);background:transparent;border:1px solid var(--line);padding:10px 18px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#221203}
+.dishes{margin:6px 0 0;padding:0;list-style:none}
+.dishes li{padding:16px 0;border-bottom:1px solid rgba(239,229,210,.1)}
+.row{display:flex;align-items:baseline;gap:12px}
+.row h3{font:500 20px/1.25 var(--serif);letter-spacing:0}
+.row i{flex:1;border-bottom:1px dotted rgba(216,165,72,.45);transform:translateY(-4px)}
+.row b{font:500 17px var(--sans);color:var(--amber-hi);white-space:nowrap}
+.dishes p{margin-top:4px;font-size:15px;color:var(--stone-dim);max-width:34em}
+.note{margin-top:18px;font-size:13.5px;color:var(--stone-dim)}
+
+/* avis */
+.avis{background:var(--navy)}
+.avis-grid{display:grid;grid-template-columns:.8fr 1.6fr;gap:clamp(32px,6vw,96px);align-items:start}
+.score b{font:300 clamp(90px,11vw,160px)/.9 var(--serif);color:var(--amber-hi);display:block}
+.score span{display:block;margin-top:14px;color:var(--stone-dim)}
+.score .stars{display:inline}
+.voices{display:grid;gap:34px}
+.voices blockquote{margin:0;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.voices p{font:300 clamp(22px,2.2vw,30px)/1.3 var(--serif)}
+.voices footer{margin-top:10px;font-size:14.5px;color:var(--stone-dim)}
+
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--ink)}
+.strip figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:16px;bottom:14px;font:italic 400 20px var(--serif);text-shadow:0 2px 14px rgba(0,0,0,.8)}
+
+/* infos */
+.infos{background:var(--ink)}
+.infos-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,90px);margin-top:44px}
+.infos dl{margin:0;display:grid;gap:26px}
+.infos dt{font-size:14px;color:var(--gold);margin-bottom:6px}
+.infos dd{margin:0;font-size:18px}
+.infos dd a{text-decoration-color:var(--line);text-underline-offset:4px}
+.hours{width:100%;border-collapse:collapse;font-size:16.5px}
+.hours td{padding:5px 0;border-bottom:1px solid rgba(239,229,210,.08)}
+.hours td:last-child{text-align:right;color:var(--stone)}
+.hours tr.today td{color:var(--amber-hi)}
+.map{border-radius:8px;overflow:hidden;border:1px solid var(--line);min-height:420px;position:relative;background:#0e1b2e}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(185deg) saturate(.6) brightness(.95) contrast(.95)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+
+footer.end{background:var(--ink);border-top:1px solid var(--line);padding:44px 0 110px;font-size:14px;color:var(--stone-dim)}
+footer.end .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+.mobile-bar{display:none}
+
+@media (max-width:860px){
+  .nav{display:none}
+  .mark{font-size:15px;letter-spacing:.28em}
+  .bar .lg{display:none}.bar .sm{display:inline}
+  .hero-media .mob{display:block}
+  .hero-media .desk{display:none}
+  .hero-media img{object-position:center 38%}
+  .hero h1{font-size:clamp(38px,11vw,60px)}
+  .split,.avis-grid,.infos-grid,.carte-grid{grid-template-columns:1fr}
+  .carte-photo{position:relative;top:0;aspect-ratio:16/10}
+  .facts{grid-template-columns:1fr}
+  .facts div + div{padding-left:0;border-left:0}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .g1{grid-column:span 2;grid-row:span 1;aspect-ratio:4/3}
+  .gal figure{aspect-ratio:3/4}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .collage{margin-top:10px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0 0;z-index:60;background:rgba(6,12,22,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .mobile-bar a{padding:15px 10px;text-align:center;text-decoration:none;font-weight:600;font-size:15px}
+  .mobile-bar a:first-child{background:linear-gradient(180deg,#f0bf62,#cf8f2c);color:#221203}
+  .credit{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip img,.gal img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="topbar">
+  <div class="demo">Maquette réalisée par Gabriel Fortun : exemple de site, pas le site officiel du restaurant.</div>
+  <div class="bar">
+    <a class="mark" href="#top" aria-label="Kehribar, retour en haut">KEHRIBAR</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#vitrine">La vitrine</a><a href="#maison">La maison</a><a href="#carte">La carte</a><a href="#avis">Avis</a><a href="#infos">Venir</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+33950749425"><span class="lg">Réserver : 09 50 74 94 25</span><span class="sm">Réserver</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img class="desk" src="img2/vitrine-top.jpg" alt="La vitrine de Kehribar vue de dessus : bacs de mezzés, salades, légumes marinés et pâtisseries" fetchpriority="high">
+    <img class="mob" src="img2/vitrine-3.jpg" alt="La vitrine de Kehribar : bacs de légumes marinés, mezzés et pâtisseries" fetchpriority="high">
+  </div>
+  <div class="hero-in">
+    <h1>Ce que vous voyez <em>en entrant.</em></h1>
+    <p class="lede">La vitrine de Kehribar : mezzés du jour, salades et légumes marinés, grillades et pâtisseries. 1 rue des Fossés Saint-Jacques, à deux pas du Panthéon.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="tel:+33950749425">Réserver une table</a>
+      <a class="btn btn-line" href="#carte">Voir la carte</a>
+    </div>
+    <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> 4,7 sur 5, d’après 5 439 avis Google</p>
+  </div>
+  <span class="credit">Photo : un client du restaurant, sur Google Maps</span>
+</section>
+
+<section class="sec vitrine" id="vitrine">
+  <div class="wrap">
+    <div class="vhead">
+      <div>
+        <p class="eyebrow">Derrière la vitre</p>
+        <h2 class="big">Tout est là, à la vue.</h2>
+      </div>
+      <p class="lead">Chez Kehribar on choisit d’abord avec les yeux : les bacs de la vitrine changent chaque jour, au rythme de la cuisine turque et grecque de la maison.</p>
+    </div>
+    <div class="gal">
+      <figure class="g1"><img src="img2/vitrine-large.jpg" alt="La vitrine complète : bacs colorés de mezzés, légumes, fruits et pâtisseries sous les lampes" loading="lazy"><figcaption>La vitrine</figcaption></figure>
+      <figure class="g2"><img src="img2/vitrine-3.jpg" alt="La vitrine de Kehribar et ses bacs de légumes marinés" loading="lazy"><figcaption>Légumes marinés</figcaption></figure>
+      <figure class="g3"><img src="img2/vitrine-4.jpg" alt="Bacs de mezzés : poivrons frits, feuilles de vigne, salades" loading="lazy"><figcaption>Mezzés du jour</figcaption></figure>
+      <figure class="g4"><img src="img2/vitrine-5.jpg" alt="Bacs de mezzés à l’intérieur de la vitrine" loading="lazy"><figcaption>Houmous, caviar d’aubergine</figcaption></figure>
+      <figure class="g5"><img src="img2/vitrine-6.jpg" alt="La vitrine réfrigérée et son comptoir en bois" loading="lazy"><figcaption>Le comptoir</figcaption></figure>
+      <figure class="g6"><img src="img2/dish-mezze.jpg" alt="Assiette de mezzés : feuilles de vigne, feta, tomates, menthe" loading="lazy"><figcaption>À partager</figcaption></figure>
+      <figure class="g7"><img src="img2/dish-karniyarik.jpg" alt="Aubergine farcie Karnıyarık, oignon rouge, tomates cerises" loading="lazy"><figcaption>Aubergines farcies</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec maison" id="maison">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <p class="eyebrow">La maison</p>
+        <h2 class="big">Une façade bleu nuit, des lettres d’or, et la pierre à l’intérieur.</h2>
+        <p class="mt">Kehribar se tient rue des Fossés Saint-Jacques, à quelques pas du Panthéon. On y entre pour la vitrine de mezzés, on y reste pour la salle : pierre apparente, bois clair, lampes de cuivre.</p>
+        <p class="mt">Le midi, on passe prendre un döner à emporter. Le soir, on s’installe, on commande des mezzés pour toute la table, une assiette de grillades, et l’on finit par un café turc dans sa tasse ciselée.</p>
+        <div class="quote">
+          <q>Une cantine très recommandable !</q>
+          <cite>Les Pieds dans le Plat, le blog de Gilles Pudlowski, juillet 2025</cite>
+        </div>
+      </div>
+      <div class="collage">
+        <img class="a" src="img/salle-pierre.jpg" alt="La salle de Kehribar : murs de pierre, tables en bois et lampes de cuivre" loading="lazy" width="1125" height="1500">
+        <img class="b" src="img/enseigne.jpg" alt="La façade bleu nuit de Kehribar et ses lettres dorées" loading="lazy" width="720" height="1280">
+        <img class="c" src="img2/baklava-close-800.jpg" alt="Baklava à la pistache" loading="lazy" width="675" height="900">
+      </div>
+    </div>
+    <div class="facts">
+      <div><b>4,7 / 5</b><span>sur 5 439 avis Google</span></div>
+      <div><b>11 h à 23 h</b><span>du lundi au samedi, fermé le dimanche</span></div>
+      <div><b>Sur place ou à emporter</b><span>et en livraison dans le quartier</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec carte" id="carte">
+  <div class="wrap">
+    <p class="eyebrow">La carte</p>
+    <h2 class="big">À table.</h2>
+    <div class="carte-grid">
+      <figure class="carte-photo" id="cartePhoto"><img id="carteImg" src="img2/vitrine-5.jpg" alt=""><figcaption id="carteCap"></figcaption></figure>
+      <div>
+        <div class="tabs" role="tablist" aria-label="Rubriques de la carte" id="tabs"></div>
+        <ul class="dishes" id="dishes" role="tabpanel"></ul>
+        <p class="note">Prix relevés sur la carte de livraison du restaurant en décembre 2026. Les prix en salle peuvent être différents.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec avis" id="avis">
+  <div class="wrap avis-grid">
+    <div class="score">
+      <b>4,7</b>
+      <span><span class="stars" aria-hidden="true">★★★★★</span><br>Note moyenne sur 5 439 avis Google, relevée en décembre 2026.</span>
+    </div>
+    <div class="voices">
+      <blockquote><p>« Le patron, Korhan, est l’un des meilleurs hôtes que l’on puisse souhaiter. »</p><footer>Avis Google, août 2026, traduit de l’anglais</footer></blockquote>
+      <blockquote><p>« L’assiette de mezzés était incroyable. L’assiette Méditerranée et les côtelettes d’agneau, exceptionnelles. »</p><footer>Avis Google, septembre 2026, traduit de l’anglais</footer></blockquote>
+      <blockquote><p>« Une adresse que je recommande vivement, surtout après une visite du Panthéon ! »</p><footer>Avis Google, traduit de l’anglais</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <figure><img src="img2/dish-grill-800.jpg" alt="Grillades à la turque" loading="lazy"><figcaption>Grillades</figcaption></figure>
+  <figure><img src="img2/dish-chicken-800.jpg" alt="Brochettes de poulet, riz et légumes" loading="lazy"><figcaption>Brochettes</figcaption></figure>
+  <figure><img src="img2/cafe-zarf-800.jpg" alt="Zarf et tasse de café turc en cuivre ciselé" loading="lazy"><figcaption>Café turc</figcaption></figure>
+  <figure><img src="img2/table-800.jpg" alt="Une table de Kehribar, verres de thé et assiettes" loading="lazy"><figcaption>À table</figcaption></figure>
+</div>
+
+<section class="sec infos" id="infos">
+  <div class="wrap">
+    <p class="eyebrow">Venir</p>
+    <h2 class="big">Venir chez Kehribar</h2>
+    <div class="infos-grid">
+      <div>
+        <dl>
+          <div><dt>Adresse</dt><dd>1 rue des Fossés Saint-Jacques, 75005 Paris<br><span style="color:var(--stone-dim);font-size:15.5px">RER B Luxembourg, à quelques pas du Panthéon</span></dd></div>
+          <div><dt>Réservation</dt><dd><a href="tel:+33950749425">09 50 74 94 25</a><br><a href="mailto:kehribarparis@outlook.fr">kehribarparis@outlook.fr</a></dd></div>
+          <div><dt>Horaires</dt><dd>
+            <table class="hours" id="hours">
+              <tr data-d="1"><td>Lundi</td><td>11 h – 23 h</td></tr>
+              <tr data-d="2"><td>Mardi</td><td>11 h – 23 h</td></tr>
+              <tr data-d="3"><td>Mercredi</td><td>11 h – 23 h</td></tr>
+              <tr data-d="4"><td>Jeudi</td><td>11 h – 23 h</td></tr>
+              <tr data-d="5"><td>Vendredi</td><td>11 h – 23 h 30</td></tr>
+              <tr data-d="6"><td>Samedi</td><td>11 h 30 – 23 h 30</td></tr>
+              <tr data-d="0"><td>Dimanche</td><td>Fermé</td></tr>
+            </table>
+          </dd></div>
+        </dl>
+        <div class="acts">
+          <a class="btn btn-gold" href="tel:+33950749425">Appeler pour réserver</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=Kehribar%2C+1+Rue+des+Foss%C3%A9s+Saint-Jacques%2C+75005+Paris" target="_blank" rel="noopener">Itinéraire</a>
+          <a class="btn btn-line" href="https://deliveroo.fr/fr/menu/paris/paris-5eme-la-sorbonne/kehribar-paris-1-rue-des-fosses-saint-jacques" target="_blank" rel="noopener">Se faire livrer</a>
+        </div>
+      </div>
+      <div class="map"><iframe title="Plan : Kehribar, 1 rue des Fossés Saint-Jacques" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.3393%2C48.8443%2C2.3474%2C48.8479&layer=mapnik&marker=48.84609%2C2.34336"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <span class="mark">KEHRIBAR</span>
+    <span>Photos : clients du restaurant sur Google Maps. Maquette de démonstration réalisée par Gabriel Fortun.</span>
+  </div>
+</footer>
+
+<div class="mobile-bar"><a href="tel:+33950749425">Réserver</a><a href="https://www.google.com/maps/dir/?api=1&destination=Kehribar%2C+1+Rue+des+Foss%C3%A9s+Saint-Jacques%2C+75005+Paris" target="_blank" rel="noopener">Itinéraire</a></div>
+
+<script>
+/* carte + photo de chaque rubrique */
+const CARTE = {
+  "Mezzés froids": { img: 'img2/vitrine-4.jpg', cap: 'Les mezzés de la vitrine', items: [
+    ["Houmous","Purée de pois chiches, sésame, citron, ail et huile d’olive.","7,50 €"],
+    ["Tarama","Œufs de cabillaud, citron et huile d’olive.","7,50 €"],
+    ["Tzatziki","Yaourt aux concombres et aux fines herbes.","8,00 €"],
+    ["Caviar d’aubergine","Aubergines grillées, ail, huile d’olive.","7,50 €"],
+    ["Feuilles de vigne","Farcies au riz.","7,50 €"],
+    ["Tapynare","Olives de Kalamata, fromage grec de brebis et anchois.","8,00 €"],
+    ["Poivrons doux","Poivrons rouges grillés, huile d’olive et persil.","7,50 €"],
+    ["Taboulé à la libanaise","Persil, menthe, tomates, oignons, semoule, citron.","7,50 €"],
+    ["Salade grecque","Salade verte, tomates, concombres, féta, oignons et poivrons.","9,00 €"],
+    ["Carottes râpées","Carottes, citron et huile d’olive.","7,00 €"] ] },
+  "Entrées chaudes": { img: 'img2/dish-karniyarik.jpg', cap: 'Aubergine farcie Karnıyarık', items: [
+    ["Börek à la féta","Deux feuilletés à la féta.","9,00 €"],
+    ["Soupe de lentilles","La soupe de la tradition turque.","7,50 €"],
+    ["Aubergines farcies à la viande","Karnıyarık, servi avec crudités et boulgour.","17,00 €"],
+    ["Aubergines farcies aux légumes","İmam bayıldı, servi avec crudités et boulgour.","16,00 €"] ] },
+  "Grillades et plats": { img: 'img2/dish-grill.jpg', cap: 'Grillades à la turque', items: [
+    ["Döner kebab","Veau et dinde grillés à la broche, crudités, boulgour et frites.","17,00 €"],
+    ["Assiette Galata","Döner kebab et adana kebab, crudités, boulgour et frites.","19,50 €"],
+    ["Assiette Topkapi","Adana kebab et köfte, boulgour et frites.","19,50 €"],
+    ["Assiette Méditerranée","Döner kebab, houmous, tarama, tzatziki, frites, boulgour et crudités.","22,00 €"],
+    ["Assiette Istanbul","Poulet, köfte, agneau, côtelettes et döner, crudités, boulgour et frites.","30,00 €"],
+    ["Köfte de bœuf","Boulettes de bœuf haché aux épices, crudités, boulgour et frites.","18,50 €"],
+    ["Brochettes de poulet","Poulet mariné à la tomate, crudités, boulgour et frites.","19,00 €"],
+    ["Brochettes d’agneau","Agneau mariné à la tomate, crudités, boulgour et frites.","21,00 €"],
+    ["Brochettes mixtes","Une brochette d’agneau et une de poulet, crudités, boulgour et frites.","25,00 €"],
+    ["Côtelettes d’agneau","Crudités, boulgour et frites.","25,00 €"],
+    ["Moussaka","Gratin d’aubergines, courgettes, pommes de terre et viande hachée.","19,00 €"] ] },
+  "Formules et sandwichs": { img: 'img2/vitrine-6.jpg', cap: 'Le comptoir et sa vitrine', items: [
+    ["Formule kebab","Sandwich döner kebab, frites, loukoum et boisson au choix.","13,00 €"],
+    ["Petit mezzé","Trois entrées froides au choix.","15,50 €"],
+    ["Grand mezzé","Le grand assortiment d’entrées froides au choix.","21,00 €"],
+    ["Sandwich döner kebab","","11,00 €"],
+    ["Sandwich poulet","","12,00 €"],
+    ["Sandwich köfte de bœuf","","12,00 €"] ] },
+  "Douceurs": { img: 'img2/baklava-close.jpg', cap: 'Baklava à la pistache', items: [
+    ["Baklava","Feuilleté, pistache, sirop.",""],
+    ["Kadaïf","Cheveux d’ange.",""],
+    ["Sarma à la pistache","Rouleaux à la pistache.",""],
+    ["Loukoums","",""],
+    ["Café turc","Servi dans sa tasse de cuivre.",""] ] }
+};
+const tabs = document.getElementById('tabs'), dishes = document.getElementById('dishes');
+function showCat(name){
+  [...tabs.children].forEach(b=>b.setAttribute('aria-selected', b.textContent===name));
+  const c = CARTE[name];
+  dishes.innerHTML = c.items.map(([n,d,p])=>`<li><div class="row"><h3>${n}</h3><i></i>${p?`<b>${p}</b>`:''}</div>${d?`<p>${d}</p>`:''}</li>`).join('');
+  const im = document.getElementById('carteImg'); im.src = c.img; im.alt = c.cap; document.getElementById('carteCap').textContent = c.cap;
+}
+Object.keys(CARTE).forEach(n=>{ const b=document.createElement('button'); b.textContent=n; b.setAttribute('role','tab'); b.onclick=()=>showCat(n); tabs.appendChild(b); });
+showCat("Mezzés froids");
+
+/* header + today */
+const topbar = document.getElementById('topbar');
+addEventListener('scroll',()=>topbar.classList.toggle('solid', scrollY>40),{passive:true});
+const tr = document.querySelector(`#hours tr[data-d="${new Date().getDay()}"]`); if(tr) tr.classList.add('today');
+</script>
+</body>
+</html>
